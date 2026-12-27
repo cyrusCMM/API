@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f3f6fc; color: #1c2940; font-family: Arial, Helvetica, sans-serif; }
+.container { max-width: 1060px; margin: 0 auto; padding: 42px 20px 70px; }
+.page-header { text-align: center; margin-bottom: 28px; }
+.eyebrow { color: #5465d9; font-size: 12px; font-weight: 800; letter-spacing: 2px; }
+h1 { margin: 10px 0; font-size: clamp(30px, 5vw, 42px); }
+.page-header p { color: #66738a; margin: 0; }
+.toolbar { background: #fff; border-radius: 14px; box-shadow: 0 3px 16px #192e5910; padding: 20px; margin-bottom: 22px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.toolbar label { font-weight: 700; }
+.toolbar input { flex: 1; min-width: 200px; border: 1px solid #cbd3e2; padding: 11px 14px; border-radius: 8px; font: inherit; }
+.toolbar input:focus { outline: 2px solid #7380ed; }
+.count { font-size: 13px; color: #65728b; }
+.user-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+.user-card { background: white; border-radius: 14px; box-shadow: 0 4px 18px #192e5912; overflow: hidden; border: 1px solid #e7ebf3; }
+.card-button { cursor: pointer; background: none; border: none; display: flex; flex-direction: column; align-items: flex-start; width: 100%; text-align: left; padding: 22px; font: inherit; color: inherit; }
+.card-button:hover { background: #f9faff; }
+.card-button:focus-visible { outline: 2px solid #5968d8; outline-offset: -3px; }
+.avatar { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 13px; background: #e7eaff; color: #4c5ed7; font-size: 24px; font-weight: bold; }
+.main-info h2 { margin: 16px 0 6px; font-size: 20px; }
+.main-info p { margin: 5px 0; color: #607088; overflow-wrap: anywhere; }
+.main-info .company { color: #4658d2; font-weight: 700; }
+.detail-label { margin-top: 18px; color: #3e50cc; font-weight: 700; font-size: 14px; }
+.details { border-top: 1px solid #e8eefa; background: #f8f9ff; padding: 8px 22px 17px; }
+.details p { line-height: 1.5; margin: 10px 0; font-size: 14px; overflow-wrap: anywhere; }
+.notice { text-align: center; background: white; border-radius: 10px; padding: 28px; }
+.error { color: #b91c1c; }
